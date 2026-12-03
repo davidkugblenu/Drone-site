@@ -12,31 +12,69 @@
 <body class="bg-white text-black">
 
     <!-- Navbar -->
-    <nav class="flex justify-between items-center px-8 py-5">
-        <h1 class="text-2xl font-bold">ASTRAL</h1>
+    
+<!-- Navbar -->
+<nav class="flex justify-between items-center px-5 md:px-8 py-5 relative">
 
-        <div class="flex gap-6 text-sm">
+    <!-- Logo -->
+    <h1 class="text-2xl font-bold">ASTRAL</h1>
+
+    <!-- Desktop Navigation -->
+    <div class="hidden md:flex gap-6 text-sm">
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="shop.html">Shop</a>
+        <a href="#">Developers</a>
+        <a href="#">Operators</a>
+        <a href="#">Blog</a>
+    </div>
+
+    <!-- Hamburger -->
+    <div class="hidden md:flex items-center gap-4">
+        <a href="#">Cart</a>
+
+        <button class="bg-black text-white px-5 py-2 rounded-full">
+            Sign In
+        </button>
+    </div>
+
+    <!-- Mobile Hamburger Menu -->
+    <details class="md:hidden relative">
+
+        <summary class="list-none cursor-pointer flex flex-col gap-1.5 p-2">
+            <span class="w-7 h-0.5 bg-black block"></span>
+            <span class="w-7 h-0.5 bg-black block"></span>
+            <span class="w-7 h-0.5 bg-black block"></span>
+        </summary>
+
+        <!-- Mobile Links -->
+        <div class="absolute right-0 top-12 bg-white shadow-lg rounded-lg w-56 p-5 flex flex-col gap-5 z-50 text-sm">
+
             <a href="#">Home</a>
             <a href="#">About</a>
             <a href="shop.html">Shop</a>
             <a href="#">Developers</a>
             <a href="#">Operators</a>
             <a href="#">Blog</a>
-        </div>
 
-        <div class="flex items-center gap-4">
+            <hr>
+
             <a href="#">Cart</a>
-            <button class="bg-black text-white px-5 py-2 rounded-full">
+
+            <button class="bg-black text-white px-5 py-3 rounded-full">
                 Sign In
             </button>
+
         </div>
-    </nav>
+
+    </details>
+
+</nav>
 
 
     <!-- Hero Section -->
     <section class="px-8 mt-8">
 
-        <h1 class="text-4xl md:text-5xl font-extrabold">
             THE FUTURE OF DRONE FLEET MANAGEMENT
         </h1>
 
@@ -51,7 +89,7 @@
                 alt="Flying drone"
                 class="w-full h-80 object-cover rounded-lg">
 
-            <a href="#" class="absolute bottom-6 right-6 bg-white text-black rounded-full px-5 py-3">
+            <a href="#" class="absolute bottom-6 right-6 bg-white text-black rounded-full px-5 py-3 hover:bg-gray-300">
                 Find Out More ↗
             </a>
         </div>
@@ -123,11 +161,10 @@
         <img 
         src="/images/Phone.jpg" 
         alt="Phones"
-        class="w-200 h-140">
+        class="md:w-400 md:h-140 lg:w-300 lg:h-150 transition duration-300 hover:-translate-y-10 ">
        </div>
 
     </section>
-
 
 
 
