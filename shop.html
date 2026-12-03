@@ -12,21 +12,52 @@
 <body class="bg-white text-black">
 
     <!-- Navbar -->
-    <nav class="flex justify-between items-center px-8 py-5">
+    <nav class="flex justify-between items-center px-5 md:px-8 py-5 relative">
         <h1 class="text-2xl font-bold">ASTRAL</h1>
 
-        <div class="flex gap-5 text-sm">
-            <a href="index.html">Home</a>
+    <!-- Desktop Navigation -->
+        <div class="hidden md:flex gap-6 text-sm">
+            <a href="index.html" class="hover:bg-black p-1 rounded-full px-4 hover:text-white zoom transition duration-200 hover:scale-130">Home</a>
+            <a href="#" class="hover:bg-black p-1 rounded-full px-4 hover:text-white zoom transition duration-200 hover:scale-130">About</a>
+            <a href="shop.html" class="hover:bg-black p-1 rounded-full px-4 hover:text-white zoom transition duration-200 hover:scale-130">Shop</a>
+            <a href="#" class="hover:bg-black p-1 rounded-full px-4 hover:text-white zoom transition duration-200 hover:scale-130">Developers</a>
+            <a href="#" class="hover:bg-black p-1 rounded-full px-4 hover:text-white zoom transition duration-200 hover:scale-130">Operators</a>
+            <a href="#" class="hover:bg-black p-1 rounded-full px-4 hover:text-white zoom transition duration-200 hover:scale-130">Blog</a>
+        </div>
+
+        
+        <button class="bg-black text-white px-5 py-2 rounded-full hover:bg-black p-1 rounded-full px-4 hover:text-white zoom transition duration-200 hover:scale-130">
+            Sign In
+        </button>
+
+         <!-- Mobile Hamburger Menu -->
+    <details class="md:hidden relative">
+
+        <summary class="list-none cursor-pointer flex flex-col gap-1.5 p-2">
+            <span class="w-7 h-0.5 bg-black block"></span>
+            <span class="w-7 h-0.5 bg-black block"></span>
+            <span class="w-7 h-0.5 bg-black block"></span>
+        </summary>
+
+        <!-- Mobile Links -->
+        <div class="absolute right-0 top-12 bg-white shadow-lg rounded-lg w-56 p-5 flex flex-col gap-5 z-50 text-sm">
+
+            <a href="#">Home</a>
             <a href="#">About</a>
             <a href="shop.html">Shop</a>
             <a href="#">Developers</a>
             <a href="#">Operators</a>
             <a href="#">Blog</a>
+
+            <button class="bg-black text-white px-5 py-3 rounded-full">
+                Sign In
+            </button>
+
         </div>
 
-        <button class="bg-black text-white px-5 py-2 rounded-full">
-            Sign In
-        </button>
+    </details>
+
+
     </nav>
 
     <!-- Page Heading -->
@@ -61,7 +92,7 @@
                 <div class="flex justify-between items-center mt-5">
                     <span class="text-sm">Built for precision flying</span>
 
-                    <button class="bg-white text-black px-5 py-2 rounded-full text-sm">
+                    <button class="bg-white text-black px-5 py-2 rounded-full text-sm zoom transition duration-200 hover:scale-130">
                         Buy Now
                     </button>
                 </div>
@@ -88,7 +119,7 @@
                 <div class="flex justify-between items-center mt-5">
                     <span class="text-sm">Ready for your next mission</span>
 
-                    <button class="bg-white text-black px-5 py-2 rounded-full text-sm">
+                    <button class="bg-white text-black px-5 py-2 rounded-full text-sm zoom transition duration-200 hover:scale-130">
                         Buy Now
                     </button>
                 </div>
@@ -167,7 +198,7 @@
                     THE FUTURE OF DRONE TECHNOLOGY
                 </h2>
 
-                <button class="mt-6 bg-white text-black px-6 py-3 rounded-full">
+                <button class="mt-6 bg-white text-black px-6 py-3 rounded-full zoom transition duration-200 hover:scale-130">
                     ▶ Watch Video
                 </button>
 
@@ -181,7 +212,7 @@
     <div class="max-w-6xl mx-auto">
         <div class="flex flex-row">
             <h2 class="text-3xl font-bold mb-8">BLOG AND NEWS</h2>
-        <a href="#" class="absolute bg-gray-200 right-2 text-black rounded-full px-5 py-3">
+        <a href="#" class=" lg:flex absolute bg-gray-200 right-2 text-black rounded-full px-5 py-3 mx-40 zoom transition duration-200 hover:scale-130">
                 Find Out More ↗
         </a>
         </div>
